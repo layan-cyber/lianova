@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Mohamed</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: linear-gradient(135deg, #1a1a1a, #0d0d0d);
+      font-family: 'Segoe UI', sans-serif;
+      color: #fff;
+    }
+
+    h1 {
+      font-size: 52px;
+      margin: 0;
+      background: linear-gradient(90deg, #1e90ff, #00ffcc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: fadeIn 2s ease forwards;
+      letter-spacing: 2px;
+    }
+
+    p {
+      margin-top: 18px;
+      font-size: 20px;
+      color: #ccc;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+      animation-delay: 1s;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .btn {
+      margin-top: 40px;
+      padding: 14px 32px;
+      font-size: 18px;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #1e90ff, #00ffcc);
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s ease;
+      box-shadow: 0 0 15px rgba(30, 144, 255, 0.5);
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+      transform: translateY(-3px);
+      box-shadow: 0 0 20px rgba(30, 144, 255, 0.8);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Happy Birthday 🎉</h1>
+  <p>Have a wonderful day, Mohamed!</p>
+
+  <button class="btn" onclick="location.href='photos.html'">
+    Click here to see our memories
+  </button>
+
+</body>
+
+</html>
